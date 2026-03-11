@@ -1,3 +1,5 @@
+# Simulación de Concurrencia en SIGET
+
 Estudiante: Julian Ramirez  
 Universidad: Institución Universitaria Pascual Bravo  
 Materia: Sistemas Operativos 2  
@@ -18,3 +20,9 @@ en un buffer compartido y los módulos de análisis procesan estos datos
 - Threads
 - Semáforos
 - Exclusión mutua (mutex)
+
+## Archivos
+
+productor_consumidor_SIGET.py → código del programa  
+Relatoria_Concurrencia_SIGET_Julian_Ramirez.pdf → documento explicativo  
+video_ejecucion.mp4 → evidencia de ejecución
